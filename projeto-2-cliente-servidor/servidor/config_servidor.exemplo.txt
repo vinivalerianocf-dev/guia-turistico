@@ -1,0 +1,8 @@
+# Copie este arquivo para config_servidor.txt e preencha com os dados do seu MySQL.
+# O config_servidor.txt fica fora do Git porque guarda senhas.
+porta=4000
+url=jdbc:mysql://localhost:3306/guia_turistico
+usuario=root
+senha=SUA_SENHA_DO_MYSQL
+# senha inicial da conta 'admin' (Modo Administrador)
+senha_admin=TROQUE_ESTA_SENHA

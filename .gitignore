@@ -1,0 +1,23 @@
+# Compilados e executáveis
+bin/
+*.class
+*.jar
+
+# Arquivos locais com senha, chave de criptografia e log (nunca publicar)
+config.properties
+config_servidor.txt
+config_cliente.txt
+chave.simetrica
+log_servidor.txt
+*.log
+
+# Roteiros exportados pelo cliente
+roteiro_*.txt
+
+# IDEs
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
